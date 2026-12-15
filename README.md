@@ -24,7 +24,6 @@
 > [!CAUTION]
 > **The SRAC Windows application (.exe) is discontinued and will not be operational from 1 January 2027.**
 > No further updates, fixes or support will be provided for it.
-> **Please check [SRAC-PRO](https://srac-pro.pages.dev/) instead.**
 
 *SRAC (Student Result Analysis Core), formerly "Student Result Analysis Compiler"*
 
