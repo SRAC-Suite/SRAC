@@ -19,11 +19,20 @@
 
 </div>
 
+# ⚠️ DISCONTINUED: SRAC Desktop (.exe)
+
+> [!CAUTION]
+> **The SRAC Windows application (.exe) is discontinued and will not be operational from 1 January 2027.**
+> No further updates, fixes or support will be provided for it.
+> **Please check [SRAC-PRO](https://srac-pro.pages.dev/) instead.**
+
+*SRAC (Student Result Analysis Core), formerly "Student Result Analysis Compiler"*
+
 ---
 
-**SRAC (Student Result Analysis Core)** is the premier **VTU result analysis software** engineered exclusively for Windows. Built specifically for faculty coordinators, HODs, and exam cell staff of **Visvesvaraya Technological University (VTU)** affiliated engineering colleges across Karnataka, SRAC completely replaces manual USN entry, broken VBScript macros, and fragile web scrapers with an enterprise-grade automated workflow.
+## Legacy readme unchanged kept for reference
 
-Set up your parameters once, run the pipeline, and walk away with **professional, audit-ready Excel, PDF, and Word reports** ready for immediate institutional submission and official compliance records.
+**SRAC (Student Result Analysis Core)** was a premier **VTU result analysis software** engineered exclusively for Windows. Built specifically for faculty coordinators, HODs, and exam cell staff of **Visvesvaraya Technological University (VTU)** affiliated engineering colleges across Karnataka, SRAC completely replaced manual USN entry, broken VBScript macros, and fragile web scrapers with an enterprise-grade automated workflow. 
 
 ---
 
@@ -36,8 +45,7 @@ Most online guides warn against standalone scrapers because 99% of them rely on 
 * **Localized AI Processing:** Utilizes a dedicated, local neural processing pipeline designed to handle dynamic CAPTCHAs and portal verifications natively, eliminating the manual friction that breaks legacy scrapers.
 * **Fault-Tolerant Engine:** Built with automated retry mechanisms, dynamic HTML parsing, and session recovery to handle university server slowdowns gracefully during peak result declaration days.
 * **100% Offline Data Privacy:** Your institution's student marks, USN lists, and SGPA roster analytics are processed entirely on your local Windows PC—never uploaded to unverified third-party cloud servers.
-* **Active Maintenance:** Continuously updated to maintain seamless compatibility with official VTU result portals (`results.vtu.ac.in`).
-
+* **Actively Maintained Throughout Its Lifecycle:** Regularly updated throughout its active run to maintain seamless compatibility with official VTU result portals (`results.vtu.ac.in`); the `.exe` version is now discontinued.
 ---
 
 ## Key Features
